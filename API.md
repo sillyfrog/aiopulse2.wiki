@@ -48,10 +48,10 @@ The `id` appears to be case insensitive, but it's recommended you always run it 
 | Query  | Format  | Response Format  | Eg Query  | Eg Response  | Comments |
 |---|---|---|---|---|---|
 | Device Name  | `!{id:3}NAME?;` | `!{id:3}NAME{name};` | `!S1SNAME?;`  | `!S1SNAMEWindow;`  | Unsure how spaces and `;` are handled |
-| Query Current Position | `!{id}r?;` | `!{id:3}r{open-percent:3}b{tilt-percent:3},R{signal:2};` | See below for more details |
+| Query Current Position | `!{id:3}r?;` | `!{id:3}r{open-percent:3}b{tilt-percent:3},R{signal:2};` | See below for more details |
 | Open | `!{id:3}o?;` | `!{id:3}o,R{signal:2};` | `!D55o;` | `!D55o,R80;` | See below for more details, when operation is complete, an updated status will also be sent |
 | Close | `!{id:3}c?;` | `!{id:3}c,R{signal:2};` | `!D55c;` | `!D55c,R80;` |  See below for more details, when operation is complete, an updated status will also be sent |
-| Move to Position | `!{id:3}m{open-percent:20}?;` | `!{id:3}m{open-percent:3},R{signal:2};` | `!D55m020;` | `!D55m020,R80;` | See below for more details, when operation is complete, an updated status will also be sent |
+| Move to Position | `!{id:3}m{open-percent:3}?;` | `!{id:3}m{open-percent:3},R{signal:2};` | `!D55m020;` | `!D55m020,R80;` | See below for more details, when operation is complete, an updated status will also be sent |
 | Status updates | N/A | `!{id:3}r{open-percent:3}b{tilt:3},R{signal:2}; | See below for more details |
 | Voltage | `!{id:3}pVc?;` | `!{id:3}pVc{voltage:5},R{signal:2};` | `!D55pVc?;` | `!D55pVc01142,R7F;` See below for more details |
 
