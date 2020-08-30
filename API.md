@@ -1,4 +1,4 @@
-A place to document the API as we figured things out. The documentation provided by Automate are available [here](https://github.com/sillyfrog/aiopulse2/issues/1).
+A place to document the API as we figured things out - this is for the "Serial" API on TCP port 1487. See [WebSockets API](websockets) for details on the WS API. The documentation provided by Automate are available [here](https://github.com/sillyfrog/aiopulse2/issues/1).
 
 # Connectivity
 
